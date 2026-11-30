@@ -1,6 +1,6 @@
 # Agent skills
 
-Nine skills shared by DMPResearch agents across all of our
+Skills shared by DMPResearch agents across all of our
 projects. Each one is a folder with a `SKILL.md` in the
 [Agent Skills](https://agentskills.io) format, plus the scripts it runs.
 
@@ -8,6 +8,7 @@ projects. Each one is a folder with a `SKILL.md` in the
 | --- | --- |
 | [`practice-audit`](skills/practice-audit/SKILL.md) | report-only repo, directory or PR diff audit against the rule catalogue |
 | [`design-references`](skills/design-references/SKILL.md) | before mocking or prototyping any UI |
+| [`uizze`](skills/uizze/SKILL.md) | designing, building or critiquing any screen: real UI references from the Uizze MCP server to judge against |
 | [`implement-well`](skills/implement-well/SKILL.md) | any implementation, from plan through final critique |
 | [`decide-or-ask`](skills/decide-or-ask/SKILL.md) | you are about to ask the owner something or stop for input |
 | [`cross-review`](skills/cross-review/SKILL.md) | a piece of work is finished, before reporting it done, committing or pushing |
@@ -40,7 +41,7 @@ shows what is installed and trusted.
 
 ## Universal
 
-The nine skills are product-neutral workflows for every DMPResearch repo.
+The skills are product-neutral workflows for every DMPResearch repo.
 `install.sh` links them into Claude Code, Codex, Cursor, Pi
 (`~/.pi/agent/skills`) and OpenCode (`${XDG_CONFIG_HOME:-~/.config}/opencode/skills`).
 Repo-specific brand, commands and approval rules stay in each repo's AGENTS.md.
@@ -111,7 +112,7 @@ python3 evals/run_evals.py scenarios    # does the agent behave right, hooks off
 python3 -I -m unittest discover -s evals/tests  # graders and fake-tool contracts
 ```
 
-All nine skills have positive and negative trigger cases; the default selects
+Every skill has positive and negative trigger cases; the default selects
 every trigger file. Reference and implementation scenarios log capture ordering,
 credits, critic inputs and artifact hashes. They reject stale or same-family
 reviews, unresolved seeded smells and hand-drawn SVG. Their fake captures test

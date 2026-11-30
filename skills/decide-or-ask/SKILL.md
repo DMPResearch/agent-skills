@@ -43,7 +43,8 @@ below.
 - **Contradiction**: two of the owner's rules conflict, a rule says "ask",
   or the request can be read two ways that lead to different products.
 - **Blocked**: you need a key, account, device or permission you can't get
-  yourself.
+  yourself. An optional reference tool with a fallback (a missing Uizze token,
+  for example) is not blocking: note the unrun check and continue.
 
 ## Not critical: decide
 

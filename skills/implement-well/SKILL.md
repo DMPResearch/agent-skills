@@ -79,7 +79,7 @@ wrong-rule and string-literal markers do not waive the length rule. A valid
 marker is listed as justified, never an approval of code quality; the critic
 must verify the reason holds and that the file remains clean.
 
-For UI, load design-references before new mockups or prototypes. Follow the
+For UI, load design-references and uizze before new mockups or prototypes. Follow the
 repo's approved mockup and design-system gates. Build only from the product's
 approved tokens and components; extend the system intentionally when a state
 is missing rather than applying ad-hoc colours, spacing or widgets per screen.

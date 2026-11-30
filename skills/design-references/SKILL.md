@@ -23,6 +23,10 @@ silenced errors and source-mirroring tests. Fix defects before handoff.
 
 ## Collect before drawing
 
+Start with the uizze skill: search Uizze for each open decision on the
+screen and keep the references it returns, with their credit lines. Then
+widen the search below.
+
 Search Dribbble in a real browser for the product's category and main user
 job. Inspect top relevant shots, not only thumbnails or search rankings.
 Choose references for composition and craft, not popularity alone. Add named

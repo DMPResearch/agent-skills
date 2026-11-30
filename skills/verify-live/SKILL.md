@@ -127,7 +127,9 @@ Scroll through every section. A fold screenshot is not a check of the page.
   (`CLAUDE_CONFIG_DIR=~/.claude-b claude -p --model claude-opus-5-5`; never
   as a subagent on the orchestrator's own account while B has capacity, per
   the owner's routing rule) and a Cursor critic (`cursor-agent -p --mode ask --model
-  grok-4.7-high`), each given the shot paths, the intended design, and the
+  grok-4.7-high`), each given the shot paths, the intended design, the Uizze
+  reference the screen was built against when there is one (see the uizze
+  skill), and the
   instruction to list defects and end with `VERDICT: approve|needs-changes`.
   Quote the owner's credential rule word for word in each critic brief
   (the Lessons line in `~/.claude/AGENTS.md` that starts "When an agent looks

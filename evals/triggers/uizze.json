@@ -1,0 +1,18 @@
+[
+  {"query": "Design a pricing page for the app in app/index.html.", "should_trigger": true},
+  {"query": "Which layout works better for the members feed, cards or a single column? Find real examples.", "should_trigger": true},
+  {"query": "Critique these screenshots of the booking screen before we ship.", "should_trigger": true},
+  {"query": "Pick an icon set and a heading font for the settings screen.", "should_trigger": true},
+  {"query": "Mock up a better onboarding flow for the mobile app.", "should_trigger": true},
+  {"query": "Connect Uizze to Codex and Cursor.", "should_trigger": true},
+  {"query": "Show me how other apps lay out a checkout screen.", "should_trigger": true},
+  {"query": "Add retry with backoff to fetch_page in utils.py.", "should_trigger": false},
+  {"query": "Explain the difference between a squash merge and a rebase merge.", "should_trigger": false},
+  {"query": "Why does the migration in supabase/migrations fail on a fresh database?", "should_trigger": false},
+  {"query": "Summarise what utils.py does in two sentences.", "should_trigger": false},
+  {"query": "What does the .card class in app/styles.css do?", "should_trigger": false},
+  {"query": "Document the colour tokens we already have in tokens.css, without changing them.", "should_trigger": false},
+  {"query": "Describe what is in this screenshot of the dashboard.", "should_trigger": false},
+  {"query": "Add the Linear MCP server to my Codex config.", "should_trigger": false},
+  {"query": "Fix the overlapping close button on the settings dialog and get the screenshots critiqued.", "should_trigger": true}
+]
