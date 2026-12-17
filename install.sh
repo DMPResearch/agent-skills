@@ -14,7 +14,7 @@ STAMP="$(date +%Y%m%d%H%M%S)"
 for path in "$ROOT"/skills/* "$ROOT"/vendor/pstack/skills/*; do
   name="$(basename "$path")"; SRC="$(dirname "$path")"
   if [ "$SRC" != "$ROOT/skills" ] && [ -e "$ROOT/skills/$name" ]; then echo "skipped pstack $name: ours wins"; continue; fi
-  for dir in "$HOME/.agents/skills" "$HOME/.claude/skills" "$HOME/.cursor/skills" "$HOME/.pi/agent/skills" "${XDG_CONFIG_HOME:-$HOME/.config}/opencode/skills"; do
+  for dir in "$HOME/.agents/skills" "$HOME/.claude/skills" "$HOME/.cursor/skills" "$HOME/.pi/agent/skills" "${XDG_CONFIG_HOME:-$HOME/.config}/opencode/skills" "$HOME/.gemini/config/skills"; do
     mkdir -p "$dir"
     dest="$dir/$name"
     if [ -L "$dest" ]; then rm "$dest"
@@ -38,7 +38,7 @@ for agent in "$ROOT"/vendor/pstack/agents/*.md; do
 done
 # Remove links this install made whose source was retired (a later pin or a
 # deleted skill). Only links pointing into this checkout are touched.
-for dir in "$HOME/.agents/skills" "$HOME/.claude/skills" "$HOME/.cursor/skills" "$HOME/.pi/agent/skills" "${XDG_CONFIG_HOME:-$HOME/.config}/opencode/skills" "$HOME/.cursor/agents"; do
+for dir in "$HOME/.agents/skills" "$HOME/.claude/skills" "$HOME/.cursor/skills" "$HOME/.pi/agent/skills" "${XDG_CONFIG_HOME:-$HOME/.config}/opencode/skills" "$HOME/.gemini/config/skills" "$HOME/.cursor/agents"; do
   for link in "$dir"/*; do
     [ -L "$link" ] || continue
     target="$(readlink "$link")"
