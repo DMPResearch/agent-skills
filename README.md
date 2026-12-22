@@ -9,6 +9,7 @@ projects. Each one is a folder with a `SKILL.md` in the
 | [`practice-audit`](skills/practice-audit/SKILL.md) | report-only repo, directory or PR diff audit against the rule catalogue |
 | [`design-references`](skills/design-references/SKILL.md) | before mocking or prototyping any UI |
 | [`uizze`](skills/uizze/SKILL.md) | designing, building or critiquing any screen: real UI references from the Uizze MCP server to judge against |
+| [`ui-composition`](skills/ui-composition/SKILL.md) | planning the layout of a whole page or screen, or when one is called flat, basic or generic |
 | [`implement-well`](skills/implement-well/SKILL.md) | any implementation, from plan through final critique |
 | [`decide-or-ask`](skills/decide-or-ask/SKILL.md) | you are about to ask the owner something or stop for input |
 | [`cross-review`](skills/cross-review/SKILL.md) | a piece of work is finished, before reporting it done, committing or pushing |
