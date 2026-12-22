@@ -161,8 +161,9 @@ hole with drawn icons, abstract shapes, gradients or glows.
 
 Write a second plan table for 390 px. Decide per section what is cut,
 reordered, pinned or swiped. Stacking the desktop columns is not a decision.
-Keep one overlap, one bleed and one jump in scale; most pages lose all three
-there. Check 360 px for sideways scroll. On both sizes look at the large type
+A page that persuades keeps one overlap, one bleed and one jump in scale;
+most lose all three there. A working screen keeps the task and its main
+action in the first view instead. Check 360 px for sideways scroll. On both sizes look at the large type
 for letters that touch between lines, words broken in odd places and faces cut
 by the edge.
 

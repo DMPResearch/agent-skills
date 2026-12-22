@@ -1,0 +1,12 @@
+[
+  {"query": "Build a landing page for a ceramics workshop. The last one we got looked basic.", "should_trigger": true},
+  {"query": "This home page feels flat and template-like. Redesign the layout.", "should_trigger": true},
+  {"query": "Plan the sections of a client site for a physiotherapist before you write any CSS.", "should_trigger": true},
+  {"query": "Lay out the whole orders dashboard: filters, table, totals and the detail panel.", "should_trigger": true},
+  {"query": "Judge the composition of these two home pages and say if either is generic.", "should_trigger": true},
+  {"query": "Change the primary button colour token from blue to green.", "should_trigger": false},
+  {"query": "The dropdown is cut off at 360 px. Fix its overflow.", "should_trigger": false},
+  {"query": "Shorten the headline on the pricing page to six words.", "should_trigger": false},
+  {"query": "Add a loading state to the existing Save button.", "should_trigger": false},
+  {"query": "Why does the grid on this page have twelve columns?", "should_trigger": false}
+]
