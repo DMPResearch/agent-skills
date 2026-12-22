@@ -26,6 +26,7 @@ Install with that repo's `install.sh`; load the skill by name, or read its
 - `decide-or-ask`: before asking the owner, stopping for input, or an unnamed deploy or release.
 - `design-references`: before mocking or prototyping any UI.
 - `uizze`: designing, building or critiquing any screen; judge the result against a real Uizze reference.
+- `ui-composition`: planning the layout of a page or screen, or when one is called flat, basic or generic.
 - `implement-well`: any implementation, from the smallest plan to the final independent critique.
 - `cross-review`: finished implementation, before reporting done, committing or pushing; dispatched workers hand review to the orchestrator.
 - `verify-live`: any UI, flow, link or native change, before calling it done or sharing it.
